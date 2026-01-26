@@ -68,3 +68,101 @@ if ("scrollRestoration" in history) {
 window.addEventListener("load", () => {
   window.scrollTo(0, 0);
 });
+
+// ================================
+// i18n - Español / Inglés
+// ================================
+const translations = {
+  es: {
+    "nav.home": "Inicio",
+    "nav.about": "Sobre mí",
+    "nav.projects": "Proyectos",
+    "nav.contact": "Contacto",
+
+    "hero.title": "Desarrollo Web Full Stack Jr <span>Java • PHP • React</span>",
+    "hero.desc": "Desarrollador Web Full Stack Jr con conocimientos en PHP (MVC), Java + Spring Boot, JavaScript/React, MySQL y SCSS. Experiencia en APIs, CRUD y buenas prácticas.",
+    "hero.cta": "Contactar",
+
+    "about.title": "Sobre mí",
+    "about.p1": "Soy desarrollador de software orientado al desarrollo web full stack. Me gusta trabajar con buenas prácticas y metodologías ágiles.",
+    "about.p2": "Disfruto crear aplicaciones completas, desde backend en PHP y Java hasta frontend con React y SCSS.",
+    "about.p3": "Me motiva aprender, resolver problemas y crecer profesionalmente dentro del mundo IT.",
+
+    "services.title" : "Lo que Hago",
+
+    "projects.title": "Proyectos",
+    "projects.barrio.desc" : "API REST para gestión de vecindarios (vecinos, accesos, quejas) en Spring Boot y frontend MVC en PHP.",
+    "projects.appsalon.desc" : "Sistema de turnos para salón de belleza con autenticación, gestión de servicios, resumen de citas y validaciones.",
+    "projects.bienesraices.desc" : "Aplicación web de bienes raíces con listado de propiedades, filtros de búsqueda y detalles de cada inmueble.",
+
+    "contact.title": "Contacto",
+    "contact.desc": "Podés comunicarte conmigo a través de cualquiera de los siguientes enlaces:",
+    "contact.email": "Email",
+    "contact.github": "GitHub",
+    "contact.linkedin": "LinkedIn",
+    "contact.qr": "Mi QR",
+
+    "footer.role": "Desarrollador Web Full Stack Jr",
+    "footer.copy": "© 2026 — Portafolio desarrollado por Matias Buenaventura."
+  },
+
+  en: {
+    "nav.home": "Home",
+    "nav.about": "About Me",
+    "nav.projects": "Projects",
+    "nav.contact": "Contact",
+
+    "hero.title": "Junior Full Stack Web Developer <span>Java • PHP • React</span>",
+    "hero.desc": "Junior Full Stack Web Developer with experience in PHP (MVC), Java + Spring Boot, React, MySQL and SCSS. APIs, CRUD and clean code practices.",
+    "hero.cta": "Contact Me",
+
+    "about.title": "About Me",
+    "about.p1": "I am a software developer focused on full stack web development, following good practices and agile methodologies.",
+    "about.p2": "I enjoy building complete applications, from backend with PHP and Java to frontend with React and SCSS.",
+    "about.p3": "I am motivated by learning, problem solving and continuous professional growth in IT.",
+
+    "services.title" : "What I Do",
+
+    "services.backend": "Building RESTful APIs and server-side applications using Java with Spring Boot and PHP with MVC architecture. Experience with database integration and CRUD operations.",
+    "services.frontend": "Creating web interfaces with JavaScript and React, responsive layouts, using Sass and tools like Vite for a fast development workflow.",
+    "services.bestpractices": "Best Practices",
+    "services.": "Implementing clean code principles, version control with Git, and agile methodologies to ensure maintainable and efficient codebases.",
+
+    "projects.title": "Projects",
+    "projects.barrio.desc" : "REST API for neighborhood administration (neighbors, access, complaints) in Spring Boot and MVC frontend in PHP.",
+    "projects.appsalon.desc" : "Appointment system for beauty salon with authentication, service management, appointment summary and validations.",
+    "projects.bienesraices.desc" : "Real estate web application with property listings, search filters and detailed information for each property.",
+
+    "contact.title": "Contact",
+    "contact.desc": "You can reach me through any of the following links:",
+    "contact.email": "Email",
+    "contact.github": "GitHub",
+    "contact.linkedin": "LinkedIn",
+    "contact.qr": "My QR",
+
+    "footer.role": "Junior Full Stack Web Developer",
+    "footer.copy": "© 2026 — Portfolio developed by Matias Buenaventura."
+  }
+};
+
+function applyLanguage(lang) {
+  document.querySelectorAll("[data-i18n]").forEach(el => {
+    const key = el.dataset.i18n;
+    if (translations[lang][key]) {
+      el.innerHTML = translations[lang][key];
+    }
+  });
+
+  localStorage.setItem("lang", lang);
+  document.getElementById("langToggle").textContent = lang === "es" ? "ENGLISH" : "ESPAÑOL";
+}
+
+document.addEventListener("DOMContentLoaded", () => {
+  const savedLang = localStorage.getItem("lang") || "es";
+  applyLanguage(savedLang);
+
+  document.getElementById("langToggle").addEventListener("click", () => {
+    const current = localStorage.getItem("lang") || "es";
+    applyLanguage(current === "es" ? "en" : "es");
+  });
+});
