@@ -242,12 +242,18 @@ header {
     padding: 1.5rem 0;
 }
 
-.navegacion-principal a {
+.navegacion-principal a ,
+.lang-btn{
+    all: unset;
     color: var(--gris-2);
     font-weight: bold;
     text-decoration: none;
     transition: .2s ease;
+    &:hover{
+        cursor: pointer;
+    }
 }
+
 
 .navegacion-principal a:hover {
     color: var(--gris-1);

@@ -1,222 +1,362 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="es">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Portafolio | Matias Buenaventura</title>
-    
-    <link rel="preload" href="css/normalize.css" as="style">
-    <link rel="stylesheet" href="css/normalize.css">
-    
-    <link href="https://fonts.googleapis.com/css2?family=Krub:wght@400;700&display=swap" rel="stylesheet">
-    
-    <link rel="preload" href="css/styles.css" as="style">
-    <link href="css/styles.css" rel="stylesheet">
-</head>
 
-<body>
+    <link rel="preload" href="css/normalize.css" as="style" />
+    <link rel="stylesheet" href="css/normalize.css" />
 
+    <link
+      href="https://fonts.googleapis.com/css2?family=Krub:wght@400;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="preload" href="css/styles.css" as="style" />
+    <link href="css/styles.css" rel="stylesheet" />
+  </head>
+
+  <body>
     <div class="particles"></div>
 
     <header>
-        <h1 class="titulo">
-            Matias Buenaventura <span>Desarrollador de Software Jr.</span>
-        </h1>
+      <h1 class="titulo">
+        Matias Buenaventura <span>Desarrollador de Software Jr.</span>
+      </h1>
     </header>
 
     <div class="nav-bg">
-        <nav class="navegacion-principal contenedor">
-            <a href="#inicio">Inicio</a>
-            <a href="#sobre-mi">Sobre mí</a>
-            <a href="#proyectos">Proyectos</a>
-            <a href="#contacto">Contacto</a>
-        </nav>
+      <nav class="navegacion-principal contenedor">
+        <a href="#inicio" data-i18n="nav.home">Inicio</a>
+        <a href="#sobre-mi" data-i18n="nav.about">Sobre mí</a>
+        <a href="#proyectos" data-i18n="nav.projects">Proyectos</a>
+        <a href="#contacto" data-i18n="nav.contact">Contacto</a>
+
+        <button class="lang-btn" id="langToggle" type="button">ENGLISH</button>
+      </nav>
     </div>
 
     <section id="inicio" class="hero">
-        <div class="contenido-hero">
-            <h2>Desarrollo Web Full Stack Jr <span>Java • PHP • React</span></h2>
-            
-            <div class="ubicacion">
-                <svg xmlns="http://www.w3.org/2000/svg" class="icon icon-tabler icon-tabler-map-pin" width="88" height="88" viewBox="0 0 24 24" stroke-width="1.5" stroke="#FFC107" fill="none" stroke-linecap="round" stroke-linejoin="round">
-                    <path stroke="none" d="M0 0h24v24H0z" />
-                    <circle cx="12" cy="11" r="3" />
-                    <path d="M17.657 16.657L13.414 20.9a1.998 1.998 0 0 1 -2.827 0l-4.244-4.243a8 8 0 1 1 11.314 0z" />
-                </svg>
-                <p>Mendoza, Argentina</p>
-            </div>
+      <div class="contenido-hero">
+        <h2 data-i18n="hero.title">
+          Desarrollo Web Full Stack Jr <span>Java • PHP • React</span>
+        </h2>
 
-            <p>
-                Desarrollador Web Full Stack Jr con conocimientos en PHP (MVC), Java + Spring Boot, JavaScript/React, MySQL y SCSS. Experiencia en creación de APIs, CRUD, autenticación, validaciones, MVC, consumo de datos y buenas prácticas.
-            </p>
-
-            <div class="hero-botones">
-                <a class="boton" href="#contacto">Contactar</a>
-                <a class="boton boton-secundario" href="cv/Matias-Buenaventura-CV.pdf" download>Descargar CV</a>
-            </div>
+        <div class="ubicacion">
+          <svg
+            xmlns="http://www.w3.org/2000/svg"
+            class="icon icon-tabler icon-tabler-map-pin"
+            width="88"
+            height="88"
+            viewBox="0 0 24 24"
+            stroke-width="1.5"
+            stroke="#FFC107"
+            fill="none"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+          >
+            <path stroke="none" d="M0 0h24v24H0z" />
+            <circle cx="12" cy="11" r="3" />
+            <path
+              d="M17.657 16.657L13.414 20.9a1.998 1.998 0 0 1 -2.827 0l-4.244-4.243a8 8 0 1 1 11.314 0z"
+            />
+          </svg>
+          <p>Mendoza, Argentina</p>
         </div>
+
+        <p data-i18n="hero.desc">
+          Desarrollador Web Full Stack Jr con conocimientos en PHP (MVC), Java +
+          Spring Boot, JavaScript/React, MySQL y SCSS. Experiencia en creación
+          de APIs, CRUD, autenticación, validaciones, MVC, consumo de datos y
+          buenas prácticas.
+        </p>
+
+        <div class="hero-botones">
+          <a class="boton" href="#contacto" data-i18n="hero.cta">Contactar</a>
+          <a
+            class="boton boton-secundario"
+            href="cv/Matias-Buenaventura-CV (Español).pdf"
+            download
+            data-i18n="hero.cv"
+          >
+            CV Español
+          </a>
+          <a
+            class="boton boton-secundario"
+            href="cv/Matias-Buenaventura-CV (English).pdf"
+            download
+            data-i18n="hero.cv"
+          >
+            CV English
+          </a>
+        </div>
+      </div>
     </section>
 
     <main class="contenedor sombra">
-        
-        <section id="sobre-mi" class="sobre-mi">
-            <h2>Sobre mí</h2>
-            <p>
-                Soy desarrollador de software orientado al desarrollo web full stack. Me gusta trabajar combinando buenas prácticas, escritura limpia de código y metodologías ágiles como Scrum.
-            </p>
-            <p>
-                Disfruto crear aplicaciones completas: desde el backend con PHP (MVC), Java + Spring Boot y MySQL, hasta el frontend con JavaScript, React y estilos construidos con SCSS.
-            </p>
-            <p>
-                Me motiva aprender, resolver problemas y mejorar continuamente. Busco experiencia laboral en IT, aportando trabajo en equipo, responsabilidad y muchas ganas de crecer como desarrollador.
-            </p>
-        </section>
+      <section id="sobre-mi" class="sobre-mi">
+        <h2 data-i18n="about.title">Sobre mí</h2>
+        <p data-i18n="about.p1">
+          Soy desarrollador de software orientado al desarrollo web full stack.
+          Me gusta trabajar combinando buenas prácticas, escritura limpia de
+          código y metodologías ágiles como Scrum.
+        </p>
+        <p data-i18n="about.p2">
+          Disfruto crear aplicaciones completas: desde el backend con PHP (MVC),
+          Java + Spring Boot y MySQL, hasta el frontend con JavaScript, React y
+          estilos construidos con SCSS.
+        </p>
+        <p data-i18n="about.p3">
+          Me motiva aprender, resolver problemas y mejorar continuamente. Busco
+          experiencia laboral en IT, aportando trabajo en equipo,
+          responsabilidad y muchas ganas de crecer como desarrollador.
+        </p>
+      </section>
 
-        <section>
-            <h2>Lo que hago</h2>
-            <div class="servicios">
-                
-                <section class="servicio">
-                    <h3>Backend</h3>
-                    <div class="iconos">
-                        <svg xmlns="http://www.w3.org/2000/svg" class="icon icon-tabler icon-tabler-server" width="40" height="40" viewBox="0 0 24 24" stroke-width="1.5" stroke="#000000" fill="none" stroke-linecap="round" stroke-linejoin="round">
-                            <rect x="3" y="4" width="18" height="8" rx="3" />
-                            <rect x="3" y="12" width="18" height="8" rx="3" />
-                            <line x1="7" y1="8" x2="7" y2="8.01" />
-                            <line x1="7" y1="16" x2="7" y2="16.01" />
-                        </svg>
-                    </div>
-                    <p>
-                        Desarrollo de APIs REST y lógica de negocio con Java (Spring Boot) y PHP (MVC). Integración con bases de datos relacionales y no relacionales como MySQL y MongoDB.
-                    </p>
-                </section>
-
-                <section class="servicio">
-                    <h3>Frontend</h3>
-                    <div class="iconos">
-                        <svg xmlns="http://www.w3.org/2000/svg" class="icon icon-tabler icon-tabler-device-desktop" width="40" height="40" viewBox="0 0 24 24" stroke-width="1.5" stroke="#000000" fill="none" stroke-linecap="round" stroke-linejoin="round">
-                            <rect x="3" y="4" width="18" height="12" rx="1" />
-                            <line x1="7" y1="20" x2="17" y2="20" />
-                            <line x1="9" y1="16" x2="9" y2="20" />
-                            <line x1="15" y1="16" x2="15" y2="20" />
-                        </svg>
-                    </div>
-                    <p>
-                        Creación de interfaces web con JavaScript y React, maquetado responsivo, uso de Sass y herramientas como Vite para un flujo de desarrollo rápido.
-                    </p>
-                </section>
-
-                <section class="servicio">
-                    <h3>Buenas prácticas</h3>
-                    <div class="iconos">
-                        <svg xmlns="http://www.w3.org/2000/svg" class="icon icon-tabler icon-tabler-git-branch" width="40" height="40" viewBox="0 0 24 24" stroke-width="1.5" stroke="#000000" fill="none" stroke-linecap="round" stroke-linejoin="round">
-                            <line x1="6" y1="3" x2="6" y2="15" />
-                            <circle cx="6" cy="18" r="3" />
-                            <circle cx="18" cy="6" r="3" />
-                            <path d="M18 9a9 9 0 0 1 -9 9" />
-                        </svg>
-                    </div>
-                    <p>
-                        Uso de Git y GitHub para control de versiones, trabajo en ramas y pull requests. Experiencia trabajando con metodologías ágiles como Scrum en proyectos académicos.
-                    </p>
-                </section>
+      <section>
+        <h2 data-i18n="services.title">Lo que hago</h2>
+        <div class="servicios">
+          <section class="servicio">
+            <h3>Backend</h3>
+            <div class="iconos">
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                class="icon icon-tabler icon-tabler-server"
+                width="40"
+                height="40"
+                viewBox="0 0 24 24"
+                stroke-width="1.5"
+                stroke="#000000"
+                fill="none"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <rect x="3" y="4" width="18" height="8" rx="3" />
+                <rect x="3" y="12" width="18" height="8" rx="3" />
+                <line x1="7" y1="8" x2="7" y2="8.01" />
+                <line x1="7" y1="16" x2="7" y2="16.01" />
+              </svg>
             </div>
-        </section>
-
-        <section id="proyectos" class="proyectos">
-            <h2>Proyectos</h2>
-            <div class="proyectos-grid">
-
-                <article class="proyecto-card fade-in">
-                    <h3>Bienes Raíces MVC</h3>
-                    <p class="proyecto-tech">PHP (MVC) · MySQL · SCSS · Gulp</p>
-                    <p class="proyecto-desc">
-                        Aplicación web para administración de propiedades con panel de administración, CRUD completo, subida de imágenes y router propio en PHP.
-                    </p>
-                    <div class="proyecto-links">
-                        <a class="boton" 
-                                href="https://github.com/Maty1337/bienesraicesMVC" 
-                                target="_blank" 
-                                rel="noopener noreferrer">
-                                Ver en GitHub
-                        </a>
-                    </div>
-                </article>
-
-                <article class="proyecto-card fade-in">
-                    <h3>AppSalon MVC</h3>
-                    <p class="proyecto-tech">PHP (MVC) · MySQL · SCSS · Gulp</p>
-                    <p class="proyecto-desc">
-                        Sistema de turnos para salón de belleza con autenticación, gestión de servicios, resumen de citas y validaciones.
-                    </p>
-                    <div class="proyecto-links">
-                        <a class="boton" href="https://github.com/Maty1337/AppSalon-MVC" target="_blank" rel="noopener noreferrer">Ver en GitHub</a>
-                    </div>
-                </article>
-
-                <article class="proyecto-card fade-in">
-                    <h3>Barrio MVC + API</h3>
-                    <p class="proyecto-tech">Java (Spring Boot) · PHP · MySQL · SCSS</p>
-                    <p class="proyecto-desc">
-                        API REST para administración de barrio (vecinos, accesos, reclamos) en Spring Boot y frontend MVC en PHP.
-                    </p>
-                    <div class="proyecto-links">
-                        <a class="boton" href="https://github.com/Maty1337/Barrio-MVC" target="_blank" rel="noopener noreferrer">Ver en GitHub</a>
-                    </div>
-                </article>
-
-            </div>
-        </section>
-
-        <section id="contacto" class="contacto">
-            <h2>Contacto</h2>
-            <p class="contacto-texto">
-                Podés comunicarte conmigo a través de cualquiera de los siguientes enlaces:
+            <p data-i18n="services.backend">
+              Desarrollo de APIs REST y lógica de negocio con Java (Spring Boot)
+              y PHP (MVC). Integración con bases de datos relacionales y no
+              relacionales como MySQL y MongoDB.
             </p>
+          </section>
 
-            <div class="contacto-links">
-                
-                <a href="https://mail.google.com/mail/?view=cm&fs=1&to=matidavidbuena@gmail.com" target="_blank" rel="noopener noreferrer" class="contact-link">
-                    <img src="https://cdn.jsdelivr.net/npm/simple-icons@v9/icons/minutemailer.svg" alt="Icono Email">
-                    <span>Email</span>
-                </a>
-
-                <a href="https://github.com/Maty1337" target="_blank" rel="noopener noreferrer" class="contact-link">
-                    <img src="https://cdn.jsdelivr.net/npm/simple-icons@v9/icons/github.svg" alt="Icono GitHub">
-                    <span>GitHub</span>
-                </a>
-
-                <a href="https://www.linkedin.com/in/mbdevesoft/" target="_blank" rel="noopener noreferrer" class="contact-link">
-                    <img src="https://cdn.jsdelivr.net/npm/simple-icons@v9/icons/linkedin.svg" alt="Icono LinkedIn">
-                    <span>LinkedIn</span>
-                </a>
-
-                <a class="contact-link contact-qr" href="https://github.com/Maty1337" target="_blank" rel="noopener noreferrer">
-                    <img src="https://api.qrserver.com/v1/create-qr-code/?size=200x200&data=https://github.com/Maty1337" alt="QR Portafolio">
-                    <span>Mi QR</span>
-                </a>
-
+          <section class="servicio">
+            <h3>Frontend</h3>
+            <div class="iconos">
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                class="icon icon-tabler icon-tabler-device-desktop"
+                width="40"
+                height="40"
+                viewBox="0 0 24 24"
+                stroke-width="1.5"
+                stroke="#000000"
+                fill="none"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <rect x="3" y="4" width="18" height="12" rx="1" />
+                <line x1="7" y1="20" x2="17" y2="20" />
+                <line x1="9" y1="16" x2="9" y2="20" />
+                <line x1="15" y1="16" x2="15" y2="20" />
+              </svg>
             </div>
-        </section>
-        
-    </main> <footer class="footer">
-        <div class="footer-contenido">
-            <p class="footer-nombre">Matias Buenaventura</p>
-            <p class="footer-rol">Desarrollador Web Full Stack Jr</p>
+            <p data-i18n="services.frontend">
+              Creación de interfaces web con JavaScript y React, maquetado
+              responsivo, uso de Sass y herramientas como Vite para un flujo de
+              desarrollo rápido.
+            </p>
+          </section>
 
-            <div class="footer-links">
-                <a href="mailto:matidavidbuena@gmail.com">Email</a>
-                <span>·</span>
-                <a href="https://github.com/Maty1337" target="_blank" rel="noopener noreferrer">GitHub</a>
-                <span>·</span>
-                <a href="https://www.linkedin.com/in/mbdevesoft/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+          <section class="servicio">
+            <h3 data-i18n="services.bestpractices">Buenas prácticas</h3>
+            <div class="iconos">
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                class="icon icon-tabler icon-tabler-git-branch"
+                width="40"
+                height="40"
+                viewBox="0 0 24 24"
+                stroke-width="1.5"
+                stroke="#000000"
+                fill="none"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <line x1="6" y1="3" x2="6" y2="15" />
+                <circle cx="6" cy="18" r="3" />
+                <circle cx="18" cy="6" r="3" />
+                <path d="M18 9a9 9 0 0 1 -9 9" />
+              </svg>
             </div>
-
-            <p class="footer-copy">© 2025 — Portafolio desarrollado por Matias Buenaventura.</p>
+            <p data-i18n="services.git">
+              Uso de Git y GitHub para control de versiones, trabajo en ramas y
+              pull requests. Experiencia trabajando con metodologías ágiles como
+              Scrum en proyectos académicos.
+            </p>
+          </section>
         </div>
+      </section>
+
+      <section id="proyectos" class="proyectos">
+        <h2 data-i18n="projects.title">Proyectos</h2>
+        <div class="proyectos-grid">
+          <article class="proyecto-card fade-in">
+            <h3>Bienes Raíces MVC</h3>
+            <p class="proyecto-tech">PHP (MVC) · MySQL · SCSS · Gulp</p>
+            <p class="proyecto-desc" data-i18n="projects.bienesraices.desc">
+              Aplicación web para administración de propiedades con panel de
+              administración, CRUD completo, subida de imágenes y router propio
+              en PHP.
+            </p>
+            <div class="proyecto-links">
+              <a
+                class="boton"
+                href="https://github.com/Maty1337/bienesraicesMVC"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                Ver en GitHub
+              </a>
+            </div>
+          </article>
+
+          <article class="proyecto-card fade-in">
+            <h3>AppSalon MVC</h3>
+            <p class="proyecto-tech">PHP (MVC) · MySQL · SCSS · Gulp</p>
+            <p class="proyecto-desc" data-i18n="projects.appsalon.desc">
+              Sistema de turnos para salón de belleza con autenticación, gestión
+              de servicios, resumen de citas y validaciones.
+            </p>
+            <div class="proyecto-links">
+              <a
+                class="boton"
+                href="https://github.com/Maty1337/AppSalon-MVC"
+                target="_blank"
+                rel="noopener noreferrer"
+                >Ver en GitHub</a
+              >
+            </div>
+          </article>
+
+          <article class="proyecto-card fade-in">
+            <h3>Barrio MVC + API</h3>
+            <p class="proyecto-tech">Java (Spring Boot) · PHP · MySQL · SCSS</p>
+            <p class="proyecto-desc" data-i18n="projects.barrio.desc">
+              API REST para administración de barrio (vecinos, accesos,
+              reclamos) en Spring Boot y frontend MVC en PHP.
+            </p>
+            <div class="proyecto-links">
+              <a
+                class="boton"
+                href="https://github.com/Maty1337/Barrio-MVC"
+                target="_blank"
+                rel="noopener noreferrer"
+                >Ver en GitHub</a
+              >
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section id="contacto" class="contacto">
+        <h2 data-i18n="contact.title">Contacto</h2>
+        <p class="contacto-texto" data-i18n="contact.desc">
+          Podés comunicarte conmigo a través de cualquiera de los siguientes
+          enlaces:
+        </p>
+
+        <div class="contacto-links">
+          <a
+            href="https://mail.google.com/mail/?view=cm&fs=1&to=matidavidbuena@gmail.com"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="contact-link"
+          >
+            <img
+              src="https://cdn.jsdelivr.net/npm/simple-icons@v9/icons/minutemailer.svg"
+              alt="Icono Email"
+            />
+            <span data-i18n="contact.email">Email</span>
+          </a>
+
+          <a
+            href="https://github.com/Maty1337"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="contact-link"
+          >
+            <img
+              src="https://cdn.jsdelivr.net/npm/simple-icons@v9/icons/github.svg"
+              alt="Icono GitHub"
+            />
+            <span>GitHub</span>
+          </a>
+
+          <a
+            href="https://www.linkedin.com/in/mbdevesoft/"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="contact-link"
+          >
+            <img
+              src="https://cdn.jsdelivr.net/npm/simple-icons@v9/icons/linkedin.svg"
+              alt="Icono LinkedIn"
+            />
+            <span data-i18n="contact.linkedin">LinkedIn</span>
+          </a>
+
+          <a
+            class="contact-link contact-qr"
+            href="https://github.com/Maty1337"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            <img
+              src="https://api.qrserver.com/v1/create-qr-code/?size=200x200&data=https://github.com/Maty1337"
+              alt="QR Portafolio"
+            />
+            <span data-i18n="contact.qr">Mi QR</span>
+          </a>
+        </div>
+      </section>
+    </main>
+    <footer class="footer">
+      <div class="footer-contenido">
+        <p class="footer-nombre">Matias Buenaventura</p>
+        <p class="footer-rol" data-i18n="footer.role">
+          Desarrollador Web Full Stack Jr
+        </p>
+
+        <div class="footer-links">
+          <a href="mailto:matidavidbuena@gmail.com">Email</a>
+          <span>·</span>
+          <a
+            href="https://github.com/Maty1337"
+            target="_blank"
+            rel="noopener noreferrer"
+            >GitHub</a
+          >
+          <span>·</span>
+          <a
+            href="https://www.linkedin.com/in/mbdevesoft/"
+            target="_blank"
+            rel="noopener noreferrer"
+            >LinkedIn</a
+          >
+        </div>
+
+        <p class="footer-copy" data-i18n="footer.copy">
+          © 2026 — Portafolio desarrollado por Matias Buenaventura.
+        </p>
+      </div>
     </footer>
 
     <script src="js/app.js"></script>
-
-</body>
+  </body>
 </html>
