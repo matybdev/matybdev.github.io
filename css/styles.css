@@ -589,12 +589,13 @@ header {
 /* 📱 MOBILE (Pantallas pequeñas) */
 @media (max-width: 768px) {
     .hero h2 {
-        font-size: 2.4rem;
+        font-size: 2.2rem;
         text-align: center;
+        padding: 0.5rem;
     }
 
     .hero .boton {
-        width: 100%;
+        width: 95%;
         text-align: center;
     }
 
@@ -630,4 +631,18 @@ header {
     .footer-links {
         gap: .5rem;
     }
+}
+
+@media (max-width: 480px) {
+  .navegacion-principal{
+    display: grid;
+    grid-template-columns: repeat(3, auto);
+    justify-content: center;
+    gap: .8rem 1rem;
+    padding: 1rem;
+  }
+  /* hacemos que el último (idioma) caiga abajo */
+  .navegacion-principal .lang-btn{
+    grid-column: 2 / 3; /* lo centra en la segunda columna */
+  }
 }
